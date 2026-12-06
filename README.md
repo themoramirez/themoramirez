@@ -8,10 +8,10 @@ I’m building **Alder**, **Afterglow**, and **Velour** for macOS. I’m testing
 
 ## Running stores and building teams
 
-I led 11 stores and nearly 70 direct reports at Victra. Before that, I ran two Frenchy’s locations, and the second crossed $1 million in sales in under a year. At AppleCare, I worked with engineering when the fix wasn’t in the playbook.
+Word is bond. When I lead a team, I tell people what I expect, give feedback straight, and follow through on what I said I’d do. I want people to trust me enough to bring me bad news early. We can fix a problem faster when nobody feels like they have to hide it.
 
 ## Selected work
 
-[See my portfolio](https://github.com/themoramirez/themoramirez/blob/main/PORTFOLIO.md): plug-in interface previews, the work behind independent releases, and **EGET**, my guest follow-up playbook.
+[See my portfolio](https://github.com/themoramirez/themoramirez/blob/main/PORTFOLIO.md): early plug-in previews, the work behind independent releases, and **EGET**, my guest follow-up playbook.
 
 [My music and website](https://themoramirez.com) · [LinkedIn](https://linkedin.com/in/mavilesramirez)

@@ -8,27 +8,27 @@ I’m building **Alder**, **Afterglow**, and **Velour** for macOS. I’m testing
 
 ### Alder
 
-![Early Alder channel-strip interface with EQ and gain reduction meters](assets/alder-early-interface.png)
+![Title panel from an early Alder prototype](assets/alder-archive-title.png)
 
-I wanted a channel strip that gets me to a useful starting point without taking the mix out of my hands. With Alder and Afterglow, I’m testing an assistant that gives me settings I can change or undo.
+My take on an analog-inspired channel strip. I want it to feel like part of the session, not another thing to figure out.
 
 ### Afterglow
 
-![Early Afterglow interface with a gain reduction meter and compressor controls](assets/afterglow-interface.png)
+![Title panel from an early Afterglow prototype](assets/afterglow-archive-title.png)
 
-Afterglow is where I’m working on compression with some color to it. I want to be able to hear what the compressor is doing without fighting the controls.
+Optical-style compression for when I want a little more feel without making the record sound worked over.
 
 ### Velour
 
-![Early Velour interface with a large gain reduction meter and separate compression and transient controls](assets/velour-interface.png)
+![Title panel from an early Velour prototype](assets/velour-archive-title.png)
 
-Velour is my take on warm compression that still lets the drums hit. I’m refining the controls without losing the punch and character I like about it.
+Warm compression that still lets the drums hit.
 
-*These are early interface previews, not the current builds or a release announcement.*
+*These excerpts show the title panels from early prototypes. I’m keeping the current interfaces private.*
 
 ## Artist development: more than finishing the mix
 
-I spent about a year interning at Baron Studios in Houston, then freelanced with the studio for three years. I took on individual projects for local and independent artists as a project manager, producer, and mixing engineer.
+I was a customer at **Barron Studios** in Houston for years before I went from booking sessions to learning how the studio ran. I spent 18 months interning and training there, then freelanced with the studio for three years. I worked with local and independent artists as a project manager, producer, and mixing engineer.
 
 On two longer artist-management engagements, I worked with each artist for about a year. One project was an album and singles; the other was a debut EP and singles. I mixed the records, worked behind the scenes on promotion, and pursued placement opportunities. I wanted both artists to understand the business well enough to make their own calls. Each went on to open an independent studio and record company.
 
@@ -36,13 +36,13 @@ On two longer artist-management engagements, I worked with each artist for about
 
 ## Running stores and building teams
 
-I led 11 stores and nearly 70 direct reports at Victra. Before that, I ran two Frenchy’s locations, and the second crossed $1 million in sales in under a year.
+Word is bond. When I lead a team, I tell people what I expect, give feedback straight, and follow through on what I said I’d do. I want people to trust me enough to bring me bad news early. We can fix a problem faster when nobody feels like they have to hide it.
 
-When a store was struggling, I wanted to know where the wheels were coming off. Were we losing people at the greeting? Were managers coaching the same thing from store to store? Did anybody follow up after a customer walked out? I built training guides, reviewed what teams were doing, and coached managers on what to fix. The district maintained over 95% operational audit compliance.
+Culture is what people see you do when the shift gets rough. If I miss something, I own it. If someone needs coaching, I give it without embarrassing them. And if I’m asking the team to meet a standard, they should see me hold myself to it first.
 
 ### EGET: Every Guest, Every Time
 
-One place I’ve put that thinking to work is **EGET**, a new playbook for teams handling guest follow-ups. The rule is simple: if we tell a guest we’ll get back to them, somebody owns it, the guest knows when to expect an update, and we close the loop.
+**EGET** takes that same idea out to the guest. It’s a new playbook for following through when a team owes someone an answer. The rule is simple: if we tell a guest we’ll get back to them, somebody owns it, the guest knows when to expect an update, and we close the loop.
 
 [Read the EGET follow-up playbook](EGET.md)
 
