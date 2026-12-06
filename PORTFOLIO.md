@@ -8,23 +8,23 @@ I’m building **Alder**, **Afterglow**, and **Velour** for macOS. I’m testing
 
 ### Alder
 
-![Title panel from an early Alder prototype](assets/alder-archive-title.png)
+![Alder product card](assets/alder-card.svg)
 
 My take on an analog-inspired channel strip. I want it to feel like part of the session, not another thing to figure out.
 
 ### Afterglow
 
-![Title panel from an early Afterglow prototype](assets/afterglow-archive-title.png)
+![Afterglow product card](assets/afterglow-card.svg)
 
 Optical-style compression for when I want a little more feel without making the record sound worked over.
 
 ### Velour
 
-![Title panel from an early Velour prototype](assets/velour-archive-title.png)
+![Velour product card](assets/velour-card.svg)
 
 Warm compression that still lets the drums hit.
 
-*These excerpts show the title panels from early prototypes. I’m keeping the current interfaces private.*
+*Product artwork only. The plug-in interfaces stay private.*
 
 ## Artist development: more than finishing the mix
 
@@ -36,13 +36,13 @@ On two longer artist-management engagements, I worked with each artist for about
 
 ## Running stores and building teams
 
-Word is bond. When I lead a team, I tell people what I expect, give feedback straight, and follow through on what I said I’d do. I want people to trust me enough to bring me bad news early. We can fix a problem faster when nobody feels like they have to hide it.
+When I lead a team, I want people to know what I expect and where they stand. I give feedback directly, follow through on what I promise, and own it when I get something wrong. If there’s a problem, I want people to feel comfortable bringing it to me while we can still fix it.
 
-Culture is what people see you do when the shift gets rough. If I miss something, I own it. If someone needs coaching, I give it without embarrassing them. And if I’m asking the team to meet a standard, they should see me hold myself to it first.
+I coach in private, agree on what needs to change, and check back. When a shift gets rough, my team should be able to count on the same standards from me that they hear on a good day.
 
 ### EGET: Every Guest, Every Time
 
-**EGET** takes that same idea out to the guest. It’s a new playbook for following through when a team owes someone an answer. The rule is simple: if we tell a guest we’ll get back to them, somebody owns it, the guest knows when to expect an update, and we close the loop.
+I wrote **EGET** to give teams a clear way to follow up with guests. If we promise an update, the guest should know who’s handling it and when they’ll hear from us.
 
 [Read the EGET follow-up playbook](EGET.md)
 

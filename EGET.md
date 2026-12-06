@@ -1,26 +1,26 @@
 # EGET: Every Guest, Every Time
 
-My rule: **Nobody should have to chase us for an update we promised.**
+**Nobody should have to chase us for an update we promised.**
 
-EGET is a guest-service playbook for retail and hospitality teams. Every guest gets acknowledged. When an issue can’t be solved on the spot, it gets a named owner and a clear next step. This is a new portfolio work sample, not a policy from a former employer.
+EGET is a follow-up playbook for retail and hospitality teams. If we can’t help a guest on the spot, they should leave knowing who’s handling it, what happens next, and when they’ll hear from us. This is a portfolio work sample, not a former employer’s policy.
 
-## What the team does
+## How it works
 
-1. **Hear them out.** Ask what they came in for and repeat back the part you need to get right. If you can fix it now, do it.
-2. **Set the next step.** If it stays open, tell the guest who owns it and give them a specific time for the next update. Confirm how they want to be contacted. Don’t promise a refund, approval, or outcome you don’t control.
-3. **Keep your word.** Reach out by the time you gave them, even if all you have is a status update. If your shift ends first, hand it to someone who accepts it. If the fix needs a manager, get the manager involved without making the guest tell their whole story again.
-4. **Close the loop.** Tell the guest what changed, what still needs to happen, or what options are left. Ask whether that addresses what they came in for. If you’re still waiting to hear back, record that as pending rather than calling it resolved.
+1. **Find out what they need.** Listen, confirm what would help, and handle it on the spot if you can.
+2. **Make a clear promise.** Tell the guest who’s taking care of it. Agree on how to reach them and give them a specific time for the next update. Promise the update, not a result you can’t guarantee.
+3. **Follow through.** Get back to the guest at the agreed time, even if you don’t have the answer yet. If your shift ends first, make sure someone takes over and knows what you promised. If you need a manager, brief them so the guest doesn’t have to start over.
+4. **Close the loop.** Tell the guest what’s been resolved and what options are left. If there’s still something to do, agree on the next step and keep it open.
 
 ## What it sounds like
 
-**Guest:** “I was told somebody would let me know whether my order was ready.”
+**Guest:** “Somebody was supposed to let me know if my order was ready.”
 
-**Team member:** “I’ll own this. I’m checking with the kitchen now. Is a text okay? You’ll hear from me by 5, even if I’m still waiting on an answer.”
+**Team member:** “I’ll check with the kitchen. Is it okay if I text you? You’ll hear from me by 5, even if I’m still waiting on an answer.”
 
-**5 p.m. update:** “Quick update like I promised: the kitchen says it’ll be ready at 5:30. If that’s too late for you, I can check what we can get ready sooner.”
+**5 p.m. update:** “Your order won’t be ready until 5:30. Does that still work for you? If not, I can check what we can get ready sooner.”
 
-## What the manager checks
+## What managers check
 
-At shift change, review open cases for three things: **owner, next action, next update time**. Once a week, review how often the team updated guests on time and why people had to reach out again. Pick one missed handoff to coach and one repeat issue to fix. Keep guest details in the approved system, not in a personal phone or a shared portfolio sample.
+At shift change, make sure every open issue has a person responsible, a next step, and a time the guest expects an update. Each week, look for promises the team missed or cases where guests had to ask again. Use one example to coach a better handoff and look for a recurring issue you can fix. Keep guest details in the approved system.
 
 [Back to selected work](PORTFOLIO.md)

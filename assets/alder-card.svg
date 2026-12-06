@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="132" viewBox="0 0 560 132" role="img" aria-labelledby="title">
+<title id="title">Alder by TrunxTherapy</title>
+<rect x="1" y="1" width="558" height="130" rx="12" fill="#17191b" stroke="#37393c"/>
+<path d="M23 24v84" fill="none" stroke="#d1aa73" stroke-width="2"/>
+<g font-family="ui-sans-serif, system-ui, sans-serif">
+<text x="42" y="34" font-size="12" letter-spacing="2" fill="#d1aa73">TRUNXTHERAPY</text>
+<text x="40" y="74" font-size="34" font-weight="700" fill="#faf5ef">Alder</text>
+<text x="42" y="103" font-size="16" fill="#d0c9c3">Analog-inspired channel strip</text>
+</g>
+<g transform="translate(0 8)" fill="none" stroke="#d1aa73" stroke-width="2" stroke-linecap="round" opacity=".66"><path d="M444 91L481 24L518 91M457 71H505" /></g>
+</svg>
