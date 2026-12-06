@@ -1,16 +1,13 @@
-# Hi, I’m Mo Ramirez
+# I’m Mo Ramirez.
 
-I’m an independent recording artist, producer, and operations leader. I make records in Logic Pro and build audio tools with **TrunxTherapy**.
+I write, record, produce, and mix my own music. Music is my therapy. **TrunxTherapy** is where I build the plug-ins I want to use on my own records.
 
-## What I work on
+## What I’m building
 
-- **Audio production and tools.** I record, produce, and mix music. On the plug-in side, I test controls, compare builds in real sessions, and document what needs another pass.
-- **Operations and quality.** I’ve led multi-site retail teams, built Excel trackers and training guides, and turned reviews into practical coaching. At AppleCare, I reviewed support quality and worked with engineering on complex cases.
+Right now I’m testing two macOS plug-ins, **Alder** and **Afterglow**, in AU and VST3. I’m working on an assistant that gives you a starting point you can tweak or undo. I test it in actual sessions because I want to hear what it does to a record, not just see that the knobs work.
 
-## TrunxTherapy development notes
+## What else I do
 
-I’m testing **Alder** and **Afterglow**, two audio plug-ins I’m building for macOS. In the latest development builds, I’m trying out an assistant that applies editable settings, along with undo and redo so it’s easy to compare changes and keep what works. I’m testing AU and VST3 builds in real sessions before sharing a public release.
+I’ve run teams across multiple stores, built Excel trackers and training guides, and worked with engineering at AppleCare when a problem wasn’t in the playbook. I like figuring out what’s off and making it easier for the next person.
 
-I use this profile for selected work samples and notes about how I build and test things. I keep employer records and unreleased source code private.
-
-[Music and website](https://themoramirez.com) · [LinkedIn](https://linkedin.com/in/mavilesramirez)
+[My music and website](https://themoramirez.com) · [LinkedIn](https://linkedin.com/in/mavilesramirez)
