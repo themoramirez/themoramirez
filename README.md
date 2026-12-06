@@ -4,7 +4,7 @@ I write, record, produce, and mix my own music. Music is my therapy. **TrunxTher
 
 ## What I’m building
 
-Right now I’m testing two macOS plug-ins, **Alder** and **Afterglow**, in AU and VST3. I’m working on an assistant that gives you a starting point you can tweak or undo. I test it in actual sessions because I want to hear what it does to a record, not just see that the knobs work.
+Right now I’m developing three macOS plug-ins for AU and VST3: **Alder**, **Afterglow**, and **Velour**. I’m working on an assistant that gives you a starting point you can tweak or undo. I test it in actual sessions because I want to hear what it does to a record, not just see that the knobs work.
 
 ## What else I do
 
