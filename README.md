@@ -4,7 +4,7 @@ I write, record, produce, and mix my own music. Music is my therapy. **TrunxTher
 
 ## What I’m building
 
-I’m building **Alder**, **Afterglow**, and **Velour** for macOS in AU and VST3. I test in real sessions because I want to hear what a plug-in does to a record, not just see that the knobs work.
+I’m building **Alder**, **Afterglow**, and **Velour** for macOS. I’m testing AU and VST3 builds, with AAX for Pro Tools on the roadmap. I test in real sessions because I want to hear what a plug-in does to a record, not just see that the knobs work.
 
 ## Running stores and building teams
 
@@ -12,6 +12,6 @@ I led 11 stores and nearly 70 direct reports at Victra. Before that, I ran two F
 
 ## Selected work
 
-[See my portfolio](https://github.com/themoramirez/themoramirez/blob/main/PORTFOLIO.md): an early look at Alder, the work behind independent releases, and how I ran stores and coached teams.
+[See my portfolio](https://github.com/themoramirez/themoramirez/blob/main/PORTFOLIO.md): plug-in interface previews, the work behind independent releases, and **EGET**, my guest follow-up playbook.
 
 [My music and website](https://themoramirez.com) · [LinkedIn](https://linkedin.com/in/mavilesramirez)

@@ -4,15 +4,27 @@ I write, record, produce, and mix my own music. Music is my therapy. **TrunxTher
 
 ## What I’m building
 
-I’m building **Alder**, **Afterglow**, and **Velour** for macOS in AU and VST3. I test in real sessions because I want to hear what a plug-in does to a record, not just see that the knobs work.
+I’m building **Alder**, **Afterglow**, and **Velour** for macOS. I’m testing AU and VST3 builds, with AAX for Pro Tools on the roadmap. I test in real sessions because I want to hear what a plug-in does to a record, not just see that the knobs work.
 
-![Early Alder channel-strip interface with EQ, gain reduction and stereo meters](assets/alder-early-interface.png)
+### Alder
 
-*Early Alder interface preview. It shows the design direction, not the current build or a shipped release.*
+![Early Alder channel-strip interface with EQ and gain reduction meters](assets/alder-early-interface.png)
 
-I started with a simple question: can a plug-in get me to a useful starting point without making decisions I can’t undo? With Alder and Afterglow, I’m testing an assistant that gives me settings I can change or undo.
+I wanted a channel strip that gets me to a useful starting point without taking the mix out of my hands. With Alder and Afterglow, I’m testing an assistant that gives me settings I can change or undo.
 
-**Velour** is my take on warm compression that still lets the drums hit. I’m refining the controls without losing the punch and character I like about it.
+### Afterglow
+
+![Early Afterglow interface with a gain reduction meter and compressor controls](assets/afterglow-interface.png)
+
+Afterglow is where I’m working on compression with some color to it. I want to be able to hear what the compressor is doing without fighting the controls.
+
+### Velour
+
+![Early Velour interface with a large gain reduction meter and separate compression and transient controls](assets/velour-interface.png)
+
+Velour is my take on warm compression that still lets the drums hit. I’m refining the controls without losing the punch and character I like about it.
+
+*These are early interface previews, not the current builds or a release announcement.*
 
 ## Artist development: more than finishing the mix
 
@@ -28,8 +40,10 @@ I led 11 stores and nearly 70 direct reports at Victra. Before that, I ran two F
 
 When a store was struggling, I wanted to know where the wheels were coming off. Were we losing people at the greeting? Were managers coaching the same thing from store to store? Did anybody follow up after a customer walked out? I built training guides, reviewed what teams were doing, and coached managers on what to fix. The district maintained over 95% operational audit compliance.
 
-One piece of that was a **2-2-2** follow-up system: two days, two weeks, and two months. I built the forms and the Excel tracker, then checked submissions myself. The point wasn’t to fill another spreadsheet. It was to make sure somebody owned the next move.
+### EGET: Every Guest, Every Time
 
-[View the 2-2-2 sample tracker](samples/2-2-2-follow-up.csv). This is a small recreation with fictional records, not an export from Victra.
+One place I’ve put that thinking to work is **EGET**, a new playbook for teams handling guest follow-ups. The rule is simple: if we tell a guest we’ll get back to them, somebody owns it, the guest knows when to expect an update, and we close the loop.
+
+[Read the EGET follow-up playbook](EGET.md)
 
 [Back to my profile](https://github.com/themoramirez)
