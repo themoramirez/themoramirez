@@ -2,13 +2,15 @@
 
 I make records, build audio tools, and make messy workflows easier to run. Here’s what that looks like in practice.
 
-## TrunxTherapy: building Alder and Afterglow
+## TrunxTherapy: building Alder, Afterglow, and Velour
 
 ![Early Alder channel-strip interface with EQ, gain reduction and stereo meters](assets/alder-early-interface.png)
 
 *Early Alder interface preview. It shows the design direction, not the current build or a shipped release.*
 
-I started with a simple question: can a plug-in get me to a useful starting point without making decisions I can’t undo? I’m testing that idea with Alder and Afterglow on macOS in AU and VST3. The assistant gives me settings I can change or undo. I use AI as a collaborator on parts of the build; I make the product calls and listen in real sessions to decide what stays.
+I started with a simple question: can a plug-in get me to a useful starting point without making decisions I can’t undo? I’m testing that idea with Alder and Afterglow on macOS in AU and VST3. The assistant gives me settings I can change or undo. I listen in real sessions to decide what stays.
+
+**Velour** is my take on warm compression that still lets the drums hit. I’m refining the controls without losing the punch and character I like about it.
 
 ## Artist development: more than finishing the mix
 
