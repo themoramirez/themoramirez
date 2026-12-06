@@ -1,14 +1,16 @@
 # Selected work | Mo Ramirez
 
-I make records, build audio tools, and make messy workflows easier to run. Here’s what that looks like in practice.
+I write, record, produce, and mix my own music. Music is my therapy. **TrunxTherapy** is where I build the plug-ins I want to use on my own records.
 
-## TrunxTherapy: building Alder, Afterglow, and Velour
+## What I’m building
+
+I’m building **Alder**, **Afterglow**, and **Velour** for macOS in AU and VST3. I test in real sessions because I want to hear what a plug-in does to a record, not just see that the knobs work.
 
 ![Early Alder channel-strip interface with EQ, gain reduction and stereo meters](assets/alder-early-interface.png)
 
 *Early Alder interface preview. It shows the design direction, not the current build or a shipped release.*
 
-I started with a simple question: can a plug-in get me to a useful starting point without making decisions I can’t undo? I’m testing that idea with Alder and Afterglow on macOS in AU and VST3. The assistant gives me settings I can change or undo. I listen in real sessions to decide what stays.
+I started with a simple question: can a plug-in get me to a useful starting point without making decisions I can’t undo? With Alder and Afterglow, I’m testing an assistant that gives me settings I can change or undo.
 
 **Velour** is my take on warm compression that still lets the drums hit. I’m refining the controls without losing the punch and character I like about it.
 
@@ -20,11 +22,13 @@ On two longer artist-management engagements, I worked with each artist for about
 
 [Hear my own music](https://themoramirez.com)
 
-## Retail operations: making follow-up useful
+## Running stores and building teams
 
-When I led an 11-store district at Victra, I built forms and an Excel tracker to see how teams greeted customers, where sales stalled, and whether we followed up. The **2-2-2** cadence meant two days, two weeks, and two months. I reviewed submissions by hand and used what I found in coaching conversations.
+I led 11 stores and nearly 70 direct reports at Victra. Before that, I ran two Frenchy’s locations, and the second crossed $1 million in sales in under a year.
 
-One thing that stuck with me: it’s not enough to log a missed sale. If I can’t tell who owns the next step or why the last one didn’t happen, the tracker isn’t helping.
+When a store was struggling, I wanted to know where the wheels were coming off. Were we losing people at the greeting? Were managers coaching the same thing from store to store? Did anybody follow up after a customer walked out? I built training guides, reviewed what teams were doing, and coached managers on what to fix. The district maintained over 95% operational audit compliance.
+
+One piece of that was a **2-2-2** follow-up system: two days, two weeks, and two months. I built the forms and the Excel tracker, then checked submissions myself. The point wasn’t to fill another spreadsheet. It was to make sure somebody owned the next move.
 
 [View the 2-2-2 sample tracker](samples/2-2-2-follow-up.csv). This is a small recreation with fictional records, not an export from Victra.
 
