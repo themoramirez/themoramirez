@@ -26,6 +26,8 @@ Warm compression that still lets the drums hit.
 
 ### Play Side B
 
+![Play Side B product card](assets/play-side-b-card.svg)
+
 A working browser audio prototype for shaping, slowing, and finishing a track.
 
 *Product artwork only. The plug-in interfaces stay private.*
