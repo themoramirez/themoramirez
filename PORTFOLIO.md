@@ -26,6 +26,12 @@ Warm compression that still lets the drums hit.
 
 *Product artwork only. The plug-in interfaces stay private.*
 
+## Play Side B
+
+Play Side B started with [Mix Check](https://themoramirez.com/mix-check). I wanted to hear what a few different moves could do to the same track without leaving the browser, so I built four tools: **Tune Up** for vocal cleanup, **Slab Check** for mix shaping and glue, **Throwed** for slowing and chopping, and **Candy Paint** for finishing a bounce.
+
+You can try the tools together, choose a separate chain for export, and save a WAV. The audio stays on your device. The browser prototype works and is still in private testing. A lighter web version and a paid DAW version are planned.
+
 ## Artist development: more than finishing the mix
 
 I was a customer at **Barron Studios** in Houston for years before I went from booking sessions to learning how the studio ran. I spent 18 months interning and training there, then freelanced with the studio for three years. I worked with local and independent artists as a project manager, producer, and mixing engineer.
