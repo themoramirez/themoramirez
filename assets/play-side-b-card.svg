@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="132" viewBox="0 0 560 132" role="img" aria-labelledby="title">
+<title id="title">Play Side B by TrunxTherapy</title>
+<rect x="1" y="1" width="558" height="130" rx="12" fill="#17191b" stroke="#37393c"/>
+<path d="M23 24v84" fill="none" stroke="#b29ae4" stroke-width="2"/>
+<g font-family="ui-sans-serif, system-ui, sans-serif">
+<text x="42" y="34" font-size="12" letter-spacing="2" fill="#b29ae4">TRUNXTHERAPY</text>
+<text x="40" y="74" font-size="34" font-weight="700" fill="#faf5ef">Play Side B</text>
+<text x="42" y="103" font-size="16" fill="#d0c9c3">Browser audio prototype</text>
+</g>
+<g transform="translate(0 8)" fill="none" stroke="#b29ae4" stroke-width="2" stroke-linecap="round" opacity=".66"><rect x="437" y="31" width="89" height="54" rx="8"/><path d="M455 70h53l-5 10h-43zM464 47a8 8 0 1 0 0 16 8 8 0 1 0 0-16zm35 0a8 8 0 1 0 0 16 8 8 0 1 0 0-16zM472 55h19"/></g>
+</svg>
