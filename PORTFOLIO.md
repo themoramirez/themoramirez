@@ -24,13 +24,11 @@ Optical-style compression for when I want a little more feel without making the 
 
 Warm compression that still lets the drums hit.
 
+### Play Side B
+
+A working browser audio prototype for shaping, slowing, and finishing a track.
+
 *Product artwork only. The plug-in interfaces stay private.*
-
-## Play Side B
-
-Play Side B started with [Mix Check](https://themoramirez.com/mix-check). I wanted to hear what a few different moves could do to the same track without leaving the browser, so I built four tools: **Tune Up** for vocal cleanup, **Slab Check** for mix shaping and glue, **Throwed** for slowing and chopping, and **Candy Paint** for finishing a bounce.
-
-You can try the tools together, choose a separate chain for export, and save a WAV. The audio stays on your device. The browser prototype works and is still in private testing. A lighter web version and a paid DAW version are planned.
 
 ## Artist development: more than finishing the mix
 
